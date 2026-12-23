@@ -1,0 +1,21 @@
+# EXPERIMENT 03: Student Record Explorer
+
+**Date:** 21 December 2026
+
+### Activities Performed
+- Planned and developed a Student Record Explorer web application using HTML, CSS and JavaScript.
+- Created separate HTML, CSS and JavaScript files using Visual Studio Code.
+- Designed a dashboard with student details, statistics and records table.
+- Implemented adding, editing and deleting student records.
+- Added search, subject filtering and sorting functionalities.
+- Implemented automatic grade calculation, average marks and highest marks.
+- Added JSON import/export and local storage to save student records.
+- Tested the application using Live Server and verified its functionalities.
+- Uploaded the project files to GitHub and deployed the website using GitHub Pages.
+- Updated the README file with the live website link.
+
+### Learning Outcome
+Gained practical knowledge of JavaScript, DOM manipulation, arrays, objects, functions, event handling, local storage, JSON operations, debugging and GitHub deployment.
+
+### Project Link
+https://rafeeka-j233.github.io/javascript-experiment-lab/
